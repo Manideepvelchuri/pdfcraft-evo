@@ -19,7 +19,7 @@ serde_json = { workspace = true }
 log = { workspace = true }
 
 [target.'cfg(target_os = "macos")'.dependencies]
-fmv-macos-events = "=0.1.0"
+fmv-macos-events = "=0.2.0"
 craft-quit = { workspace = true, features = ["menu"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
@@ -31,7 +31,7 @@ raw-window-handle = "0.6"
 
 [target.'cfg(target_os = "windows")'.dependencies]
 winsafe = { version = "0.0.29", default-features = false, features = ["user", "advapi"] }
-windows = { version = "0.62", default-features = false, features = ["std", "UI_ViewManagement"] }
+windows = { version = "0.101", default-features = false, features = ["std", "UI_ViewManagement"] }
 uds_windows = "=1.2.1"
 
 [build-dependencies]
